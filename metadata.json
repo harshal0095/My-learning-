@@ -1,0 +1,7 @@
+{
+  "name": "DeutschPath – My Personal German Tutor",
+  "description": "A comprehensive, slow-paced German learning platform for Hindi speakers. From Alphabet to B1 with Hindi explanations, news, and stories.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
